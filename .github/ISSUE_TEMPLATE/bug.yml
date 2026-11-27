@@ -1,0 +1,26 @@
+name: Erro
+description: Algo não funciona como deveria
+title: "[erro] "
+body:
+  - type: markdown
+    attributes:
+      value: "Não inclua senhas, tokens ou dados pessoais reais (nem em capturas de tela)."
+  - type: textarea
+    attributes:
+      label: O que aconteceu
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Passos para reproduzir
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: O que era esperado
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Ambiente
+      placeholder: produção, homologação ou local; navegador
